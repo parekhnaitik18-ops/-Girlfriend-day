@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Girlfriend Day ❤️</title>
+
+<style>
+
+.memorySection{
+
+
+margin-top:50px;
+
+}
+
+
+.memorySection h2{
+
+font-size:32px;
+margin-bottom:25px;
+
+}
+
+
+
+.gallery{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+
+
+.memoryCard{
+
+width:220px;
+background:rgba(255,255,255,0.2);
+padding:15px;
+border-radius:25px;
+transition:.5s;
+box-shadow:0 0 20px rgba(255,255,255,0.2);
+
+}
+
+
+
+.memoryCard:hover{
+
+transform:translateY(-15px) rotate(2deg);
+box-shadow:0 0 35px rgba(255,255,255,0.5);
+
+}
+
+
+
+.memoryCard img{
+
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:20px;
+
+}
+
+
+
+.memoryCard p{
+
+font-size:17px;
+margin-top:15px;
+
+}
+
+
+
+.hidden{
+
+display:none;
+opacity:0;
+
+}
+
+
+.show{
+
+display:block;
+animation:appear 1.5s forwards;
+
+}
+
+
+#surprise{
+
+margin-top:30px;
+
+}
+
+
+#surprise h2{
+
+font-size:32px;
+margin-bottom:15px;
+
+}
+
+
+.loveCard{
+
+margin-top:25px;
+padding:25px;
+border-radius:25px;
+background:rgba(255,255,255,0.2);
+box-shadow:0 0 25px rgba(255,255,255,0.3);
+
+}
+
+
+.loveCard h3{
+
+font-size:25px;
+margin-bottom:15px;
+
+}
+
+
+
+@keyframes appear{
+
+from{
+
+opacity:0;
+transform:translateY(50px) scale(.8);
+
+}
+
+
+to{
+
+opacity:1;
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow-x:hidden;
+    color:white;
+}
+
+/* Floating hearts background */
+
+#hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.heart{
+    position:absolute;
+    color:#fff;
+    font-size:25px;
+    animation:float 8s linear infinite;
+    opacity:0.8;
+}
+
+
+@keyframes float{
+
+0%{
+    transform:translateY(100vh) scale(0);
+}
+
+50%{
+    opacity:1;
+}
+
+100%{
+    transform:translateY(-10vh) scale(1.5);
+    opacity:0;
+}
+
+}
+
+
+/* Main Page */
+
+.page{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+}
+
+
+.container{
+
+    width:90%;
+    max-width:900px;
+    text-align:center;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:40px;
+    box-shadow:0 0 40px rgba(255,0,100,0.3);
+
+}
+
+
+.bigHeart{
+
+    font-size:100px;
+    animation:pulse 1.5s infinite;
+
+}
+
+
+@keyframes pulse{
+
+50%{
+    transform:scale(1.2);
+}
+
+}
+
+
+h1{
+
+    font-size:45px;
+    margin:20px 0;
+    text-shadow:0 0 20px white;
+
+}
+
+
+p{
+
+    font-size:20px;
+    line-height:1.6;
+
+}
+
+
+button{
+
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff3366;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.1);
+    background:#ff1744;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:600px){
+
+h1{
+    font-size:32px;
+}
+
+.bigHeart{
+    font-size:70px;
+}
+
+.container{
+    padding:25px;
+}
+
+}
+
+.counterSection{
+
+margin-top:50px;
+
+}
+
+
+.counterBox{
+
+margin:25px auto;
+padding:25px;
+border-radius:25px;
+background:rgba(255,255,255,0.2);
+font-size:22px;
+box-shadow:0 0 30px rgba(255,255,255,0.3);
+
+}
+
+
+.musicBtn{
+
+background:#9c27b0;
+
+}
+
+
+.musicBtn:hover{
+
+background:#7b1fa2;
+
+}
+
+.finalSection{
+
+margin-top:60px;
+
+}
+
+
+.finalSection h2{
+
+font-size:35px;
+margin-bottom:20px;
+
+}
+
+
+
+#finalMessage{
+
+margin-top:35px;
+padding:30px;
+border-radius:30px;
+background:rgba(255,255,255,0.18);
+box-shadow:0 0 40px rgba(255,255,255,0.4);
+
+}
+
+
+
+.firework{
+
+font-size:35px;
+animation:blink 1s infinite;
+
+}
+
+
+
+@keyframes blink{
+
+50%{
+
+transform:scale(1.3);
+
+}
+
+}
+
+
+#finalMessage h1{
+
+font-size:40px;
+
+}
+
+
+
+#finalMessage p{
+
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div id="hearts"></div>
+
+
+<section class="page">
+
+<div class="container">
+
+<div id="memories" class="memorySection">
+
+<h2>
+Our Beautiful Memories 📸
+</h2>
+
+<div class="gallery">
+
+<div class="memoryCard">
+<img src="photo1.jpeg.jpeg">
+<p>Our First Memory ❤️</p>
+</div>
+
+
+<div class="memoryCard">
+<img src="photo2.jpeg.jpeg">
+<p>Beautiful Moments Together 💕</p>
+</div>
+
+
+<div class="memoryCard">
+<img src="photo3.jpeg.jpeg">
+<p>Forever Special ✨</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="counterSection">
+
+<h2>
+Our Love Timer 💕
+</h2>
+
+<div class="counterBox">
+
+<p id="loveTime">
+Loading our memories...
+</p>
+
+</div>
+
+
+<button onclick="playMusic()" class="musicBtn">
+🎵 Audio message to my love
+</button>
+
+
+<audio id="music">
+<source src="Audio message to my love.mpeg" type="audio/mpeg">
+</audio>
+
+
+</div>
+
+<div class="finalSection">
+
+<h2>
+One Last Surprise 💝
+</h2>
+
+
+<button onclick="showFinal()">
+Click For Final Surprise ✨
+</button>
+
+
+<div id="finalMessage" class="hidden">
+
+<div class="firework">
+❤️ ✨ ❤️ ✨ ❤️
+</div>
+
+
+<h1>
+You Are My Favorite Person ❤️
+</h1>
+
+
+<p>
+Thank you for filling my life with happiness,
+smiles and unforgettable memories.
+Happy Girlfriend Day 💕
+</p>
+
+
+<div class="bigHeart">
+❤️
+</div>
+
+
+</div>
+
+</div>
+
+<div class="bigHeart">
+❤️
+</div>
+
+
+<h1>
+Happy Girlfriend Day ❤️
+</h1>
+
+
+<p>
+A special little world created only for the most special person in my life.
+</p>
+
+<button onclick="openSurprise()">
+Open My Surprise 💝
+</button>
+
+
+<div id="surprise" class="hidden">
+
+<h2>
+For My Special Person ❤️
+</h2>
+
+<p>
+Every moment with you feels like a beautiful memory.
+You bring happiness, smiles and a special meaning to my life.
+Thank you for being a wonderful part of my journey.
+</p>
+
+
+<div class="loveCard">
+
+<h3>
+My Promise To You 💖
+</h3>
+
+<p>
+I will always respect you, support your dreams,
+and keep creating beautiful memories together.
+</p>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+<script>
+
+let startDate = new Date("2026-4-10");
+
+
+function updateLoveTime(){
+
+let now = new Date();
+
+let difference = now - startDate;
+
+
+let days = Math.floor(
+difference/(1000*60*60*24)
+);
+
+
+let hours = Math.floor(
+(difference/(1000*60*60))%24
+);
+
+
+let minutes = Math.floor(
+(difference/(1000*60))%60
+);
+
+
+let seconds = Math.floor(
+(difference/1000)%60
+);
+
+
+document.getElementById("loveTime").innerHTML =
+days+" Days ❤️ "+
+hours+" Hours ❤️ "+
+minutes+" Minutes ❤️ "+
+seconds+" Seconds";
+
+
+}
+
+
+setInterval(updateLoveTime,1000);
+
+
+
+function playMusic(){
+
+let music=document.getElementById("music");
+
+music.play();
+
+}    
+
+// Floating hearts generator
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.animationDuration=
+(4+Math.random()*5)+"s";
+
+heart.style.fontSize=
+(15+Math.random()*30)+"px";
+
+
+document
+.getElementById("hearts")
+.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+
+}
+
+
+setInterval(createHeart,300);
+
+function openSurprise(){
+
+let surprise=document.getElementById("surprise");
+
+surprise.classList.remove("hidden");
+
+surprise.classList.add("show");
+
+}
+
+function showFinal(){
+
+let message=document.getElementById("finalMessage");
+
+
+message.classList.remove("hidden");
+
+message.classList.add("show");
+
+
+createFireworks();
+
+}
+
+
+
+function createFireworks(){
+
+for(let i=0;i<30;i++){
+
+let spark=document.createElement("div");
+
+spark.innerHTML="✨";
+
+spark.style.position="fixed";
+
+spark.style.left=Math.random()*100+"%";
+
+spark.style.top=Math.random()*100+"%";
+
+spark.style.fontSize=
+(15+Math.random()*30)+"px";
+
+
+spark.style.animation=
+"appear 2s";
+
+
+document.body.appendChild(spark);
+
+
+setTimeout(()=>{
+
+spark.remove();
+
+},2000);
+
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
